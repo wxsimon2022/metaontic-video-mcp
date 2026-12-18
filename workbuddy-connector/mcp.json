@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "metaontic-video-cloud": {
+      "type": "streamableHttp",
+      "url": "https://mcp.hadloop.com/mcp",
+      "timeout": 60000,
+      "oauth": {
+        "scope": "video:read video:generate model:read image:generate"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "MetaOnticVideo 视频创作",
+  "name_zh": "MetaOnticVideo 视频创作",
+  "name_en": "MetaOnticVideo",
+  "description": "Check models and balance, estimate video costs, create images and video segments after approval, and review task charges.",
+  "description_zh": "查询模型和额度，预估视频费用。授权后生成图片、修改已生成的图片或逐段制作视频，查询任务与结算。",
+  "description_en": "Check models and balance, estimate video costs, create images and video segments after approval, and review task charges.",
+  "source": "metaontic-video-cloud",
+  "type": "mcp",
+  "version": "1.0.3",
+  "examples_zh": [
+    "查询我的可用模型和剩余额度",
+    "预估一条 60 秒竖屏视频的分段与费用，先不生成",
+    "帮我设计一张横版商品图，先确认预览费用"
+  ],
+  "examples_en": [
+    "Check my available models and balance.",
+    "Estimate a 60-second portrait video without generating it.",
+    "Plan a landscape product image and confirm the preview cost first."
+  ],
+  "auth_mode": "server-side",
+  "server_auth": {
+    "auth_type": "mcp_oauth",
+    "data": {
+      "mcp_oauth": {
+        "server_url": "https://mcp.hadloop.com/mcp"
+      }
+    }
+  }
+}
