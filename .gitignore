@@ -1,0 +1,7 @@
+.DS_Store
+.env*
+mcp.json
+node_modules/
+dist/
+video-projects/
+image-tasks/
